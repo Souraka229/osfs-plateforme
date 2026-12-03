@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+:root {
+  --bordeaux: #7a1230;
+  --bordeaux-deep: #5a0d23;
+  --or: #f0b323;
+  --or-soft: #fbf1d6;
+  --creme: #faf7f2;
+  --encre: #231a1c;
+  --gris: #6b6064;
+  --trait: #e8e0d8;
+}
+
+@theme inline {
+  --color-bordeaux: var(--bordeaux);
+  --color-bordeaux-deep: var(--bordeaux-deep);
+  --color-or: var(--or);
+  --color-or-soft: var(--or-soft);
+  --color-creme: var(--creme);
+  --color-encre: var(--encre);
+  --color-gris: var(--gris);
+  --color-trait: var(--trait);
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+  --font-serif: var(--font-serif), Georgia, serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #ffffff;
+  color: var(--encre);
+  font-family: var(--font-sans);
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-serif);
+  letter-spacing: -0.01em;
+}
+
+:focus-visible {
+  outline: 3px solid var(--or);
+  outline-offset: 2px;
+}
+
+.champ {
+  width: 100%;
+  border: 1px solid #cfc5bc;
+  border-radius: 6px;
+  padding: 0.6rem 0.75rem;
+  background: #fff;
+  font-size: 0.95rem;
+}
+.champ:focus {
+  border-color: var(--bordeaux);
+  outline: 2px solid var(--or);
+  outline-offset: 0;
+}
